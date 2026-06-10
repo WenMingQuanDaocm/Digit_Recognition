@@ -1,0 +1,9 @@
+Best KNN Model
+n_neighbors: 1
+Accuracy: 0.949500
+Macro-F1: 0.949347
+
+Best MLP Model
+hidden_layer_sizes: (200, 100)
+Accuracy: 0.949500
+Macro-F1: 0.949104
